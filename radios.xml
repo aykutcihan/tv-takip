@@ -167,493 +167,475 @@
     <display-name lang="tr">K-Pop</display-name>
     <icon src="https://mediacdns.karnaval.com/media/station_media/362/logos/small_logo.png?v=170725021316" />
   </channel>
-  <programme start="20261226000031 +0300" stop="20261226005909 +0300" channel="karnaval.1">
-    <title lang="tr">Joris Voorn - Spectrum Radio</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/72480/albumcover_400x400/cover_72480.jpg?v=130225041633" />
+  <programme start="20261226040323 +0300" stop="20261226050403 +0300" channel="karnaval.1">
+    <title lang="tr">Hardwell - Hardwell On Air</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/69229/albumcover_400x400/cover_69229.jpg?v=021024014907" />
   </programme>
-  <programme start="20261226005909 +0300" stop="20261226012909 +0300" channel="karnaval.1">
+  <programme start="20261226050403 +0300" stop="20261226053403 +0300" channel="karnaval.1">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226012909 +0300" stop="20261226015909 +0300" channel="karnaval.1">
+  <programme start="20261226053403 +0300" stop="20261226060403 +0300" channel="karnaval.1">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226015909 +0300" stop="20261226022909 +0300" channel="karnaval.1">
+  <programme start="20261226060403 +0300" stop="20261226063403 +0300" channel="karnaval.1">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226022909 +0300" stop="20261226025909 +0300" channel="karnaval.1">
+  <programme start="20261226063403 +0300" stop="20261226070403 +0300" channel="karnaval.1">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226025909 +0300" stop="20261226032909 +0300" channel="karnaval.1">
+  <programme start="20261226070403 +0300" stop="20261226073403 +0300" channel="karnaval.1">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226032909 +0300" stop="20261226035909 +0300" channel="karnaval.1">
+  <programme start="20261226073403 +0300" stop="20261226080341 +0300" channel="karnaval.1">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226035909 +0300" stop="20261226040032 +0300" channel="karnaval.1">
+  <programme start="20261226040324 +0300" stop="20261226040627 +0300" channel="karnaval.106">
+    <title lang="tr">Ali Haydar Güçlü - Munzurun Dağlarında</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/80031/albumcover_400x400/cover_80031.jpg?v=011226100024" />
+  </programme>
+  <programme start="20261226040627 +0300" stop="20261226043627 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235910 +0300" stop="20261226000628 +0300" channel="karnaval.106">
-    <title lang="tr">Neşet Ertaş - Yolcu</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/17592/albumcover_400x400/cover_17592.jpg?v=180115045313" />
-  </programme>
-  <programme start="20261226000628 +0300" stop="20261226003628 +0300" channel="karnaval.106">
+  <programme start="20261226043627 +0300" stop="20261226050627 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003628 +0300" stop="20261226010628 +0300" channel="karnaval.106">
+  <programme start="20261226050627 +0300" stop="20261226053627 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010628 +0300" stop="20261226013628 +0300" channel="karnaval.106">
+  <programme start="20261226053627 +0300" stop="20261226060627 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013628 +0300" stop="20261226020628 +0300" channel="karnaval.106">
+  <programme start="20261226060627 +0300" stop="20261226063627 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020628 +0300" stop="20261226023628 +0300" channel="karnaval.106">
+  <programme start="20261226063627 +0300" stop="20261226070627 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023628 +0300" stop="20261226030628 +0300" channel="karnaval.106">
+  <programme start="20261226070627 +0300" stop="20261226073627 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030628 +0300" stop="20261226033628 +0300" channel="karnaval.106">
+  <programme start="20261226073627 +0300" stop="20261226080341 +0300" channel="karnaval.106">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033628 +0300" stop="20261226040032 +0300" channel="karnaval.106">
+  <programme start="20261226040217 +0300" stop="20261226040749 +0300" channel="karnaval.13">
+    <title lang="tr">Orhan Gencebay - Batsın Bu Dünya</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/9934/albumcover_400x400/cover_9934.jpg?v=180413081021" />
+  </programme>
+  <programme start="20261226040749 +0300" stop="20261226043749 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235944 +0300" stop="20261226000508 +0300" channel="karnaval.13">
-    <title lang="tr">Orhan Gencebay - Beni Böyle Sev</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/9957/albumcover_400x400/cover_9957.jpg?v=180413081023" />
-  </programme>
-  <programme start="20261226000508 +0300" stop="20261226003508 +0300" channel="karnaval.13">
+  <programme start="20261226043749 +0300" stop="20261226050749 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003508 +0300" stop="20261226010508 +0300" channel="karnaval.13">
+  <programme start="20261226050749 +0300" stop="20261226053749 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010508 +0300" stop="20261226013508 +0300" channel="karnaval.13">
+  <programme start="20261226053749 +0300" stop="20261226060749 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013508 +0300" stop="20261226020508 +0300" channel="karnaval.13">
+  <programme start="20261226060749 +0300" stop="20261226063749 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020508 +0300" stop="20261226023508 +0300" channel="karnaval.13">
+  <programme start="20261226063749 +0300" stop="20261226070749 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023508 +0300" stop="20261226030508 +0300" channel="karnaval.13">
+  <programme start="20261226070749 +0300" stop="20261226073749 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030508 +0300" stop="20261226033508 +0300" channel="karnaval.13">
+  <programme start="20261226073749 +0300" stop="20261226080341 +0300" channel="karnaval.13">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033508 +0300" stop="20261226040032 +0300" channel="karnaval.13">
-    <title lang="tr">Müzik Yayını</title>
-  </programme>
-  <programme start="20261226000030 +0300" stop="20261226000306 +0300" channel="karnaval.15">
-    <title lang="tr">Katmore - Counterfeit</title>
+  <programme start="20261226040202 +0300" stop="20261226040544 +0300" channel="karnaval.15">
+    <title lang="tr">Miley Cyrus - Redlights</title>
     <icon src="https://mediacdns.karnaval.com/media/station_media/3/default_images/default_artist_image_1_1_1000_1000_0.jpg?v=200826123406" />
   </programme>
-  <programme start="20261226000306 +0300" stop="20261226003306 +0300" channel="karnaval.15">
+  <programme start="20261226040544 +0300" stop="20261226043544 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003306 +0300" stop="20261226010306 +0300" channel="karnaval.15">
+  <programme start="20261226043544 +0300" stop="20261226050544 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010306 +0300" stop="20261226013306 +0300" channel="karnaval.15">
+  <programme start="20261226050544 +0300" stop="20261226053544 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013306 +0300" stop="20261226020306 +0300" channel="karnaval.15">
+  <programme start="20261226053544 +0300" stop="20261226060544 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020306 +0300" stop="20261226023306 +0300" channel="karnaval.15">
+  <programme start="20261226060544 +0300" stop="20261226063544 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023306 +0300" stop="20261226030306 +0300" channel="karnaval.15">
+  <programme start="20261226063544 +0300" stop="20261226070544 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030306 +0300" stop="20261226033306 +0300" channel="karnaval.15">
+  <programme start="20261226070544 +0300" stop="20261226073544 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033306 +0300" stop="20261226040032 +0300" channel="karnaval.15">
+  <programme start="20261226073544 +0300" stop="20261226080341 +0300" channel="karnaval.15">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235909 +0300" stop="20261226000523 +0300" channel="karnaval.16">
-    <title lang="tr">Chico Hamilton - Le Ka Jo</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/10411/albumcover_400x400/cover_10411.jpg?v=180413081055" />
+  <programme start="20261226040328 +0300" stop="20261226040656 +0300" channel="karnaval.16">
+    <title lang="tr">Nat King Cole - Imagination</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/8625/albumcover_400x400/cover_8625.jpg?v=180413080849" />
   </programme>
-  <programme start="20261226000523 +0300" stop="20261226003523 +0300" channel="karnaval.16">
+  <programme start="20261226040656 +0300" stop="20261226043656 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003523 +0300" stop="20261226010523 +0300" channel="karnaval.16">
+  <programme start="20261226043656 +0300" stop="20261226050656 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010523 +0300" stop="20261226013523 +0300" channel="karnaval.16">
+  <programme start="20261226050656 +0300" stop="20261226053656 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013523 +0300" stop="20261226020523 +0300" channel="karnaval.16">
+  <programme start="20261226053656 +0300" stop="20261226060656 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020523 +0300" stop="20261226023523 +0300" channel="karnaval.16">
+  <programme start="20261226060656 +0300" stop="20261226063656 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023523 +0300" stop="20261226030523 +0300" channel="karnaval.16">
+  <programme start="20261226063656 +0300" stop="20261226070656 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030523 +0300" stop="20261226033523 +0300" channel="karnaval.16">
+  <programme start="20261226070656 +0300" stop="20261226073656 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033523 +0300" stop="20261226040032 +0300" channel="karnaval.16">
+  <programme start="20261226073656 +0300" stop="20261226080341 +0300" channel="karnaval.16">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235913 +0300" stop="20261226000320 +0300" channel="karnaval.17">
-    <title lang="tr">Fırat Tanış - Yani</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/36478/albumcover_400x400/cover_36478.jpg?v=261118035449" />
+  <programme start="20261226040313 +0300" stop="20261226040857 +0300" channel="karnaval.17">
+    <title lang="tr">Pinhani - Dön Bak Dünyaya (JoyTurk Akustik)</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/23802/albumcover_400x400/cover_23802.jpg?v=251116050730" />
   </programme>
-  <programme start="20261226000320 +0300" stop="20261226003320 +0300" channel="karnaval.17">
+  <programme start="20261226040857 +0300" stop="20261226043857 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003320 +0300" stop="20261226010320 +0300" channel="karnaval.17">
+  <programme start="20261226043857 +0300" stop="20261226050857 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010320 +0300" stop="20261226013320 +0300" channel="karnaval.17">
+  <programme start="20261226050857 +0300" stop="20261226053857 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013320 +0300" stop="20261226020320 +0300" channel="karnaval.17">
+  <programme start="20261226053857 +0300" stop="20261226060857 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020320 +0300" stop="20261226023320 +0300" channel="karnaval.17">
+  <programme start="20261226060857 +0300" stop="20261226063857 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023320 +0300" stop="20261226030320 +0300" channel="karnaval.17">
+  <programme start="20261226063857 +0300" stop="20261226070857 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030320 +0300" stop="20261226033320 +0300" channel="karnaval.17">
+  <programme start="20261226070857 +0300" stop="20261226073857 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033320 +0300" stop="20261226040032 +0300" channel="karnaval.17">
+  <programme start="20261226073857 +0300" stop="20261226080341 +0300" channel="karnaval.17">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226000029 +0300" stop="20261226000831 +0300" channel="karnaval.19">
-    <title lang="tr">Wolfgang Amadeus Mozart - Sonata For 2 Pianos D Major, K.448, 1.Allegro Con Spirito</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/15952/albumcover_400x400/cover_15952.jpg?v=141014055645" />
+  <programme start="20261226040237 +0300" stop="20261226040519 +0300" channel="karnaval.19">
+    <title lang="tr">Ludwig van Beethoven - 7 Bagatelles For Piano, Op.33, 2.Scherzo.Allegro</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/13705/albumcover_400x400/cover_13705.jpg?v=140314010633" />
   </programme>
-  <programme start="20261226000831 +0300" stop="20261226003831 +0300" channel="karnaval.19">
+  <programme start="20261226040519 +0300" stop="20261226043519 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003831 +0300" stop="20261226010831 +0300" channel="karnaval.19">
+  <programme start="20261226043519 +0300" stop="20261226050519 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010831 +0300" stop="20261226013831 +0300" channel="karnaval.19">
+  <programme start="20261226050519 +0300" stop="20261226053519 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013831 +0300" stop="20261226020831 +0300" channel="karnaval.19">
+  <programme start="20261226053519 +0300" stop="20261226060519 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020831 +0300" stop="20261226023831 +0300" channel="karnaval.19">
+  <programme start="20261226060519 +0300" stop="20261226063519 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023831 +0300" stop="20261226030831 +0300" channel="karnaval.19">
+  <programme start="20261226063519 +0300" stop="20261226070519 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030831 +0300" stop="20261226033831 +0300" channel="karnaval.19">
+  <programme start="20261226070519 +0300" stop="20261226073519 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033831 +0300" stop="20261226040032 +0300" channel="karnaval.19">
+  <programme start="20261226073519 +0300" stop="20261226080341 +0300" channel="karnaval.19">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235913 +0300" stop="20261226000319 +0300" channel="karnaval.2">
-    <title lang="tr">Kahraman Deniz - Böyle Sever</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/37591/albumcover_400x400/cover_37591.jpg?v=090119024328" />
+  <programme start="20261226040241 +0300" stop="20261226040633 +0300" channel="karnaval.2">
+    <title lang="tr">Gülden - Gel de Yak</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/20768/albumcover_400x400/cover_20768.jpg?v=080715115434" />
   </programme>
-  <programme start="20261226000319 +0300" stop="20261226003319 +0300" channel="karnaval.2">
+  <programme start="20261226040633 +0300" stop="20261226043633 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003319 +0300" stop="20261226010319 +0300" channel="karnaval.2">
+  <programme start="20261226043633 +0300" stop="20261226050633 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010319 +0300" stop="20261226013319 +0300" channel="karnaval.2">
+  <programme start="20261226050633 +0300" stop="20261226053633 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013319 +0300" stop="20261226020319 +0300" channel="karnaval.2">
+  <programme start="20261226053633 +0300" stop="20261226060633 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020319 +0300" stop="20261226023319 +0300" channel="karnaval.2">
+  <programme start="20261226060633 +0300" stop="20261226063633 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023319 +0300" stop="20261226030319 +0300" channel="karnaval.2">
+  <programme start="20261226063633 +0300" stop="20261226070633 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030319 +0300" stop="20261226033319 +0300" channel="karnaval.2">
+  <programme start="20261226070633 +0300" stop="20261226073633 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033319 +0300" stop="20261226040032 +0300" channel="karnaval.2">
+  <programme start="20261226073633 +0300" stop="20261226080341 +0300" channel="karnaval.2">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235913 +0300" stop="20261226000223 +0300" channel="karnaval.23">
-    <title lang="tr">Yalın - Yaz Gülü</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/44835/albumcover_400x400/cover_44835.jpg?v=030621044626" />
+  <programme start="20261226040205 +0300" stop="20261226040541 +0300" channel="karnaval.23">
+    <title lang="tr">Göksel - Uzaktan</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/2250/albumcover_400x400/album_media_2250_01.jpg?v=180413072954" />
   </programme>
-  <programme start="20261226000223 +0300" stop="20261226003223 +0300" channel="karnaval.23">
+  <programme start="20261226040541 +0300" stop="20261226043541 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003223 +0300" stop="20261226010223 +0300" channel="karnaval.23">
+  <programme start="20261226043541 +0300" stop="20261226050541 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010223 +0300" stop="20261226013223 +0300" channel="karnaval.23">
+  <programme start="20261226050541 +0300" stop="20261226053541 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013223 +0300" stop="20261226020223 +0300" channel="karnaval.23">
+  <programme start="20261226053541 +0300" stop="20261226060541 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020223 +0300" stop="20261226023223 +0300" channel="karnaval.23">
+  <programme start="20261226060541 +0300" stop="20261226063541 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023223 +0300" stop="20261226030223 +0300" channel="karnaval.23">
+  <programme start="20261226063541 +0300" stop="20261226070541 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030223 +0300" stop="20261226033223 +0300" channel="karnaval.23">
+  <programme start="20261226070541 +0300" stop="20261226073541 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033223 +0300" stop="20261226040032 +0300" channel="karnaval.23">
+  <programme start="20261226073541 +0300" stop="20261226080341 +0300" channel="karnaval.23">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235934 +0300" stop="20261226000245 +0300" channel="karnaval.3">
-    <title lang="tr">The Chemical Brothers - Galvanize</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/3048/albumcover_400x400/album_media_3048_01.jpg?v=180413080227" />
+  <programme start="20261226040320 +0300" stop="20261226040704 +0300" channel="karnaval.3">
+    <title lang="tr">Justice - Flower In Hurricane</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/79764/albumcover_400x400/cover_79764.jpg?v=261026095757" />
   </programme>
-  <programme start="20261226000245 +0300" stop="20261226003245 +0300" channel="karnaval.3">
+  <programme start="20261226040704 +0300" stop="20261226043704 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003245 +0300" stop="20261226010245 +0300" channel="karnaval.3">
+  <programme start="20261226043704 +0300" stop="20261226050704 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010245 +0300" stop="20261226013245 +0300" channel="karnaval.3">
+  <programme start="20261226050704 +0300" stop="20261226053704 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013245 +0300" stop="20261226020245 +0300" channel="karnaval.3">
+  <programme start="20261226053704 +0300" stop="20261226060704 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020245 +0300" stop="20261226023245 +0300" channel="karnaval.3">
+  <programme start="20261226060704 +0300" stop="20261226063704 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023245 +0300" stop="20261226030245 +0300" channel="karnaval.3">
+  <programme start="20261226063704 +0300" stop="20261226070704 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030245 +0300" stop="20261226033245 +0300" channel="karnaval.3">
+  <programme start="20261226070704 +0300" stop="20261226073704 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033245 +0300" stop="20261226040032 +0300" channel="karnaval.3">
+  <programme start="20261226073704 +0300" stop="20261226080341 +0300" channel="karnaval.3">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235948 +0300" stop="20261226000331 +0300" channel="karnaval.356">
-    <title lang="tr">Madrigal - Dip</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/44869/albumcover_400x400/cover_44869.jpg?v=241022032619" />
+  <programme start="20261226040257 +0300" stop="20261226040643 +0300" channel="karnaval.356">
+    <title lang="tr">Yüzyüzeyken Konuşuruz - Sen Varsın Diye</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/45457/albumcover_400x400/cover_45457.jpg?v=040821025722" />
   </programme>
-  <programme start="20261226000331 +0300" stop="20261226003331 +0300" channel="karnaval.356">
+  <programme start="20261226040643 +0300" stop="20261226043643 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003331 +0300" stop="20261226010331 +0300" channel="karnaval.356">
+  <programme start="20261226043643 +0300" stop="20261226050643 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010331 +0300" stop="20261226013331 +0300" channel="karnaval.356">
+  <programme start="20261226050643 +0300" stop="20261226053643 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013331 +0300" stop="20261226020331 +0300" channel="karnaval.356">
+  <programme start="20261226053643 +0300" stop="20261226060643 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020331 +0300" stop="20261226023331 +0300" channel="karnaval.356">
+  <programme start="20261226060643 +0300" stop="20261226063643 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023331 +0300" stop="20261226030331 +0300" channel="karnaval.356">
+  <programme start="20261226063643 +0300" stop="20261226070643 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030331 +0300" stop="20261226033331 +0300" channel="karnaval.356">
+  <programme start="20261226070643 +0300" stop="20261226073643 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033331 +0300" stop="20261226040032 +0300" channel="karnaval.356">
+  <programme start="20261226073643 +0300" stop="20261226080341 +0300" channel="karnaval.356">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235930 +0300" stop="20261226000210 +0300" channel="karnaval.357">
-    <title lang="tr">Ambulo / Mell O - Spindrift</title>
+  <programme start="20261226040221 +0300" stop="20261226040446 +0300" channel="karnaval.357">
+    <title lang="tr">Monma - Chrono</title>
     <icon src="https://mediacdns.karnaval.com/media/station_media/17/default_images/default_artist_image_1_1_1000_1000_0.jpg?v=300126101730" />
   </programme>
-  <programme start="20261226000210 +0300" stop="20261226003210 +0300" channel="karnaval.357">
+  <programme start="20261226040446 +0300" stop="20261226043446 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003210 +0300" stop="20261226010210 +0300" channel="karnaval.357">
+  <programme start="20261226043446 +0300" stop="20261226050446 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010210 +0300" stop="20261226013210 +0300" channel="karnaval.357">
+  <programme start="20261226050446 +0300" stop="20261226053446 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013210 +0300" stop="20261226020210 +0300" channel="karnaval.357">
+  <programme start="20261226053446 +0300" stop="20261226060446 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020210 +0300" stop="20261226023210 +0300" channel="karnaval.357">
+  <programme start="20261226060446 +0300" stop="20261226063446 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023210 +0300" stop="20261226030210 +0300" channel="karnaval.357">
+  <programme start="20261226063446 +0300" stop="20261226070446 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030210 +0300" stop="20261226033210 +0300" channel="karnaval.357">
+  <programme start="20261226070446 +0300" stop="20261226073446 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033210 +0300" stop="20261226040032 +0300" channel="karnaval.357">
+  <programme start="20261226073446 +0300" stop="20261226080341 +0300" channel="karnaval.357">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235921 +0300" stop="20261226000249 +0300" channel="karnaval.4">
-    <title lang="tr">Ziynet Sali - Ömrüm</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/39402/albumcover_400x400/cover_39402.jpg?v=130220103732" />
+  <programme start="20261226040252 +0300" stop="20261226040606 +0300" channel="karnaval.4">
+    <title lang="tr">Burak Bulut - Garson</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/79863/albumcover_400x400/cover_79863.jpg?v=091126092810" />
   </programme>
-  <programme start="20261226000249 +0300" stop="20261226003249 +0300" channel="karnaval.4">
+  <programme start="20261226040606 +0300" stop="20261226043606 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003249 +0300" stop="20261226010249 +0300" channel="karnaval.4">
+  <programme start="20261226043606 +0300" stop="20261226050606 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010249 +0300" stop="20261226013249 +0300" channel="karnaval.4">
+  <programme start="20261226050606 +0300" stop="20261226053606 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013249 +0300" stop="20261226020249 +0300" channel="karnaval.4">
+  <programme start="20261226053606 +0300" stop="20261226060606 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020249 +0300" stop="20261226023249 +0300" channel="karnaval.4">
+  <programme start="20261226060606 +0300" stop="20261226063606 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023249 +0300" stop="20261226030249 +0300" channel="karnaval.4">
+  <programme start="20261226063606 +0300" stop="20261226070606 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030249 +0300" stop="20261226033249 +0300" channel="karnaval.4">
+  <programme start="20261226070606 +0300" stop="20261226073606 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033249 +0300" stop="20261226040032 +0300" channel="karnaval.4">
+  <programme start="20261226073606 +0300" stop="20261226080341 +0300" channel="karnaval.4">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226000006 +0300" stop="20261226000518 +0300" channel="karnaval.42">
-    <title lang="tr">Ajda Pekkan - Ölsem Unutmam (Gökhan Koşar Remix)</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/68591/albumcover_400x400/cover_68591.jpg?v=160924034929" />
+  <programme start="20261226040326 +0300" stop="20261226040642 +0300" channel="karnaval.42">
+    <title lang="tr">Sefo - İsyankar</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/77712/albumcover_400x400/cover_77712.jpg?v=020626083048" />
   </programme>
-  <programme start="20261226000518 +0300" stop="20261226003518 +0300" channel="karnaval.42">
+  <programme start="20261226040642 +0300" stop="20261226043642 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003518 +0300" stop="20261226010518 +0300" channel="karnaval.42">
+  <programme start="20261226043642 +0300" stop="20261226050642 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010518 +0300" stop="20261226013518 +0300" channel="karnaval.42">
+  <programme start="20261226050642 +0300" stop="20261226053642 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013518 +0300" stop="20261226020518 +0300" channel="karnaval.42">
+  <programme start="20261226053642 +0300" stop="20261226060642 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020518 +0300" stop="20261226023518 +0300" channel="karnaval.42">
+  <programme start="20261226060642 +0300" stop="20261226063642 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023518 +0300" stop="20261226030518 +0300" channel="karnaval.42">
+  <programme start="20261226063642 +0300" stop="20261226070642 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030518 +0300" stop="20261226033518 +0300" channel="karnaval.42">
+  <programme start="20261226070642 +0300" stop="20261226073642 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033518 +0300" stop="20261226040032 +0300" channel="karnaval.42">
+  <programme start="20261226073642 +0300" stop="20261226080341 +0300" channel="karnaval.42">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261225235925 +0300" stop="20261226000150 +0300" channel="karnaval.5">
-    <title lang="tr">Era7capone - CISTAK</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/66360/albumcover_400x400/cover_66360.jpg?v=110624110149" />
+  <programme start="20261226040233 +0300" stop="20261226040502 +0300" channel="karnaval.5">
+    <title lang="tr">Ati242 - Her Nerdeysen</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/69822/albumcover_400x400/cover_69822.jpg?v=151024111757" />
   </programme>
-  <programme start="20261226000150 +0300" stop="20261226003150 +0300" channel="karnaval.5">
+  <programme start="20261226040502 +0300" stop="20261226043502 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003150 +0300" stop="20261226010150 +0300" channel="karnaval.5">
+  <programme start="20261226043502 +0300" stop="20261226050502 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010150 +0300" stop="20261226013150 +0300" channel="karnaval.5">
+  <programme start="20261226050502 +0300" stop="20261226053502 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013150 +0300" stop="20261226020150 +0300" channel="karnaval.5">
+  <programme start="20261226053502 +0300" stop="20261226060502 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020150 +0300" stop="20261226023150 +0300" channel="karnaval.5">
+  <programme start="20261226060502 +0300" stop="20261226063502 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023150 +0300" stop="20261226030150 +0300" channel="karnaval.5">
+  <programme start="20261226063502 +0300" stop="20261226070502 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030150 +0300" stop="20261226033150 +0300" channel="karnaval.5">
+  <programme start="20261226070502 +0300" stop="20261226073502 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033150 +0300" stop="20261226040032 +0300" channel="karnaval.5">
+  <programme start="20261226073502 +0300" stop="20261226080341 +0300" channel="karnaval.5">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226000005 +0300" stop="20261226000829 +0300" channel="karnaval.8">
-    <title lang="tr">Irena Grafenauer - Flute Concerto No.1 in G, K.313-Adagio Non Troppo</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/14650/albumcover_400x400/cover_14650.jpg?v=130514053318" />
+  <programme start="20261226040116 +0300" stop="20261226040347 +0300" channel="karnaval.8">
+    <title lang="tr">Einstein Baby Lullaby Academy - Twinkle Twinkle Little Star</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/38851/albumcover_400x400/cover_38851.jpg?v=241019011419" />
   </programme>
-  <programme start="20261226000829 +0300" stop="20261226003829 +0300" channel="karnaval.8">
+  <programme start="20261226040347 +0300" stop="20261226043347 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003829 +0300" stop="20261226010829 +0300" channel="karnaval.8">
+  <programme start="20261226043347 +0300" stop="20261226050347 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010829 +0300" stop="20261226013829 +0300" channel="karnaval.8">
+  <programme start="20261226050347 +0300" stop="20261226053347 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013829 +0300" stop="20261226020829 +0300" channel="karnaval.8">
+  <programme start="20261226053347 +0300" stop="20261226060347 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020829 +0300" stop="20261226023829 +0300" channel="karnaval.8">
+  <programme start="20261226060347 +0300" stop="20261226063347 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023829 +0300" stop="20261226030829 +0300" channel="karnaval.8">
+  <programme start="20261226063347 +0300" stop="20261226070347 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030829 +0300" stop="20261226033829 +0300" channel="karnaval.8">
+  <programme start="20261226070347 +0300" stop="20261226073347 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033829 +0300" stop="20261226040032 +0300" channel="karnaval.8">
+  <programme start="20261226073347 +0300" stop="20261226080341 +0300" channel="karnaval.8">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226000017 +0300" stop="20261226000358 +0300" channel="karnaval.9">
-    <title lang="tr">Nil Burak - Ağla Halime</title>
-    <icon src="https://mediacdns.karnaval.com/media/album_media/5596/albumcover_400x400/cover_5596.jpg?v=180413080534" />
+  <programme start="20261226040210 +0300" stop="20261226040527 +0300" channel="karnaval.9">
+    <title lang="tr">Sezen Aksu - Hoşgörü</title>
+    <icon src="https://mediacdns.karnaval.com/media/album_media/1449/albumcover_400x400/album_media_1449_01.jpg?v=180413072834" />
   </programme>
-  <programme start="20261226000358 +0300" stop="20261226003358 +0300" channel="karnaval.9">
+  <programme start="20261226040527 +0300" stop="20261226043527 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226003358 +0300" stop="20261226010358 +0300" channel="karnaval.9">
+  <programme start="20261226043527 +0300" stop="20261226050527 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226010358 +0300" stop="20261226013358 +0300" channel="karnaval.9">
+  <programme start="20261226050527 +0300" stop="20261226053527 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226013358 +0300" stop="20261226020358 +0300" channel="karnaval.9">
+  <programme start="20261226053527 +0300" stop="20261226060527 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226020358 +0300" stop="20261226023358 +0300" channel="karnaval.9">
+  <programme start="20261226060527 +0300" stop="20261226063527 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226023358 +0300" stop="20261226030358 +0300" channel="karnaval.9">
+  <programme start="20261226063527 +0300" stop="20261226070527 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226030358 +0300" stop="20261226033358 +0300" channel="karnaval.9">
+  <programme start="20261226070527 +0300" stop="20261226073527 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
   </programme>
-  <programme start="20261226033358 +0300" stop="20261226040032 +0300" channel="karnaval.9">
+  <programme start="20261226073527 +0300" stop="20261226080341 +0300" channel="karnaval.9">
     <title lang="tr">Müzik Yayını</title>
-  </programme>
-  <programme start="20261225100500 +0300" stop="20261225110000 +0300" channel="trt.radyo.antalya-radyosu">
-    <title lang="tr">Bölge Gündemi</title>
-  </programme>
-  <programme start="20261225110000 +0300" stop="20261225130000 +0300" channel="trt.radyo.antalya-radyosu">
-    <title lang="tr">Hayatın İçinden</title>
-  </programme>
-  <programme start="20261225130000 +0300" stop="20261225150700 +0300" channel="trt.radyo.antalya-radyosu">
-    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
-  </programme>
-  <programme start="20261225150700 +0300" stop="20261225160000 +0300" channel="trt.radyo.antalya-radyosu">
-    <title lang="tr">Genç Yaşam</title>
-  </programme>
-  <programme start="20261225160000 +0300" stop="20261226100500 +0300" channel="trt.radyo.antalya-radyosu">
-    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
   <programme start="20261226100500 +0300" stop="20261226110000 +0300" channel="trt.radyo.antalya-radyosu">
     <title lang="tr">Bölge Gündemi</title>
@@ -733,19 +715,22 @@
   <programme start="20261231160000 +0300" stop="20270101100500 +0300" channel="trt.radyo.antalya-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225100500 +0300" stop="20261225110000 +0300" channel="trt.radyo.cukurova-radyosu">
+  <programme start="20270101100500 +0300" stop="20270101110000 +0300" channel="trt.radyo.antalya-radyosu">
     <title lang="tr">Bölge Gündemi</title>
   </programme>
-  <programme start="20261225110000 +0300" stop="20261225130000 +0300" channel="trt.radyo.cukurova-radyosu">
+  <programme start="20270101110000 +0300" stop="20270101120000 +0300" channel="trt.radyo.antalya-radyosu">
     <title lang="tr">Hayatın İçinden</title>
   </programme>
-  <programme start="20261225130000 +0300" stop="20261225150700 +0300" channel="trt.radyo.cukurova-radyosu">
+  <programme start="20270101120000 +0300" stop="20270101130000 +0300" channel="trt.radyo.antalya-radyosu">
+    <title lang="tr">İstek Saati</title>
+  </programme>
+  <programme start="20270101130000 +0300" stop="20270101150700 +0300" channel="trt.radyo.antalya-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225150700 +0300" stop="20261225160000 +0300" channel="trt.radyo.cukurova-radyosu">
+  <programme start="20270101150700 +0300" stop="20270101160000 +0300" channel="trt.radyo.antalya-radyosu">
     <title lang="tr">Genç Yaşam</title>
   </programme>
-  <programme start="20261225160000 +0300" stop="20261226100500 +0300" channel="trt.radyo.cukurova-radyosu">
+  <programme start="20270101160000 +0300" stop="20270102100500 +0300" channel="trt.radyo.antalya-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
   <programme start="20261226100500 +0300" stop="20261226110000 +0300" channel="trt.radyo.cukurova-radyosu">
@@ -826,19 +811,22 @@
   <programme start="20261231160000 +0300" stop="20270101100500 +0300" channel="trt.radyo.cukurova-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225100500 +0300" stop="20261225110000 +0300" channel="trt.radyo.erzurum-radyosu">
+  <programme start="20270101100500 +0300" stop="20270101110000 +0300" channel="trt.radyo.cukurova-radyosu">
     <title lang="tr">Bölge Gündemi</title>
   </programme>
-  <programme start="20261225110000 +0300" stop="20261225130000 +0300" channel="trt.radyo.erzurum-radyosu">
+  <programme start="20270101110000 +0300" stop="20270101120000 +0300" channel="trt.radyo.cukurova-radyosu">
     <title lang="tr">Hayatın İçinden</title>
   </programme>
-  <programme start="20261225130000 +0300" stop="20261225150700 +0300" channel="trt.radyo.erzurum-radyosu">
+  <programme start="20270101120000 +0300" stop="20270101130000 +0300" channel="trt.radyo.cukurova-radyosu">
+    <title lang="tr">İstek Saati</title>
+  </programme>
+  <programme start="20270101130000 +0300" stop="20270101150700 +0300" channel="trt.radyo.cukurova-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225150700 +0300" stop="20261225160000 +0300" channel="trt.radyo.erzurum-radyosu">
+  <programme start="20270101150700 +0300" stop="20270101160000 +0300" channel="trt.radyo.cukurova-radyosu">
     <title lang="tr">Genç Yaşam</title>
   </programme>
-  <programme start="20261225160000 +0300" stop="20261226100500 +0300" channel="trt.radyo.erzurum-radyosu">
+  <programme start="20270101160000 +0300" stop="20270102100500 +0300" channel="trt.radyo.cukurova-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
   <programme start="20261226100500 +0300" stop="20261226110000 +0300" channel="trt.radyo.erzurum-radyosu">
@@ -919,19 +907,22 @@
   <programme start="20261231160000 +0300" stop="20270101100500 +0300" channel="trt.radyo.erzurum-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225100500 +0300" stop="20261225110000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+  <programme start="20270101100500 +0300" stop="20270101110000 +0300" channel="trt.radyo.erzurum-radyosu">
     <title lang="tr">Bölge Gündemi</title>
   </programme>
-  <programme start="20261225110000 +0300" stop="20261225130000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+  <programme start="20270101110000 +0300" stop="20270101120000 +0300" channel="trt.radyo.erzurum-radyosu">
     <title lang="tr">Hayatın İçinden</title>
   </programme>
-  <programme start="20261225130000 +0300" stop="20261225150700 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+  <programme start="20270101120000 +0300" stop="20270101130000 +0300" channel="trt.radyo.erzurum-radyosu">
+    <title lang="tr">İstek Saati</title>
+  </programme>
+  <programme start="20270101130000 +0300" stop="20270101150700 +0300" channel="trt.radyo.erzurum-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225150700 +0300" stop="20261225160000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+  <programme start="20270101150700 +0300" stop="20270101160000 +0300" channel="trt.radyo.erzurum-radyosu">
     <title lang="tr">Genç Yaşam</title>
   </programme>
-  <programme start="20261225160000 +0300" stop="20261226100500 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+  <programme start="20270101160000 +0300" stop="20270102100500 +0300" channel="trt.radyo.erzurum-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
   <programme start="20261226100500 +0300" stop="20261226110000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
@@ -1012,11 +1003,23 @@
   <programme start="20261231160000 +0300" stop="20270101100500 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225000000 +0300" stop="20261225120000 +0300" channel="trt.radyo.memleketim-fm">
-    <title lang="tr">24 Saat Kesintisiz Müzik 5</title>
+  <programme start="20270101100500 +0300" stop="20270101110000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+    <title lang="tr">Bölge Gündemi</title>
   </programme>
-  <programme start="20261225120000 +0300" stop="20261226000000 +0300" channel="trt.radyo.memleketim-fm">
-    <title lang="tr">24 Saat Kesintisiz Müzik 5</title>
+  <programme start="20270101110000 +0300" stop="20270101120000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+    <title lang="tr">Hayatın İçinden</title>
+  </programme>
+  <programme start="20270101120000 +0300" stop="20270101130000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+    <title lang="tr">İstek Saati</title>
+  </programme>
+  <programme start="20270101130000 +0300" stop="20270101150700 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
+  </programme>
+  <programme start="20270101150700 +0300" stop="20270101160000 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+    <title lang="tr">Genç Yaşam</title>
+  </programme>
+  <programme start="20270101160000 +0300" stop="20270102100500 +0300" channel="trt.radyo.gap-diyarbakir-radyosu">
+    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
   <programme start="20261226000000 +0300" stop="20261226120000 +0300" channel="trt.radyo.memleketim-fm">
     <title lang="tr">24 Saat Kesintisiz Müzik 6</title>
@@ -1054,113 +1057,11 @@
   <programme start="20261231120000 +0300" stop="20270101000000 +0300" channel="trt.radyo.memleketim-fm">
     <title lang="tr">24 Saat Kesintisiz Müzik 4</title>
   </programme>
-  <programme start="20261225000000 +0300" stop="20261225005900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Gece ve Müzik</title>
+  <programme start="20270101000000 +0300" stop="20270101120000 +0300" channel="trt.radyo.memleketim-fm">
+    <title lang="tr">24 Saat Kesintisiz Müzik 5</title>
   </programme>
-  <programme start="20261225005900 +0300" stop="20261225010000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225010000 +0300" stop="20261225070000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Ebu Euroclassıc Notturno</title>
-  </programme>
-  <programme start="20261225070000 +0300" stop="20261225070500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225070500 +0300" stop="20261225080000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Radyo 3 Günışığı</title>
-  </programme>
-  <programme start="20261225080000 +0300" stop="20261225085900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Radyo 3 Sabah</title>
-  </programme>
-  <programme start="20261225085900 +0300" stop="20261225090000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225090000 +0300" stop="20261225095900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Klasik Müzikle Dünya Turu</title>
-  </programme>
-  <programme start="20261225095900 +0300" stop="20261225100000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225100000 +0300" stop="20261225105900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Dünya Sahne Ve Stüdyolarından</title>
-  </programme>
-  <programme start="20261225105900 +0300" stop="20261225110000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225110000 +0300" stop="20261225115900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Saklı Notalar</title>
-  </programme>
-  <programme start="20261225115900 +0300" stop="20261225120000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225120000 +0300" stop="20261225120500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225120500 +0300" stop="20261225130000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">İklimlere Yolculuk</title>
-  </programme>
-  <programme start="20261225130000 +0300" stop="20261225135900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Maestro'nun Günlüğü</title>
-  </programme>
-  <programme start="20261225135900 +0300" stop="20261225140000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225140000 +0300" stop="20261225145900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Yorumlar Yorumcular</title>
-  </programme>
-  <programme start="20261225145900 +0300" stop="20261225150000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225150000 +0300" stop="20261225155900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Pervane</title>
-  </programme>
-  <programme start="20261225155900 +0300" stop="20261225160000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225160000 +0300" stop="20261225165900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Atmosfer</title>
-  </programme>
-  <programme start="20261225165900 +0300" stop="20261225170000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225170000 +0300" stop="20261225170500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225170500 +0300" stop="20261225180000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">İleri Frekans</title>
-  </programme>
-  <programme start="20261225180000 +0300" stop="20261225185900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Pop Durock</title>
-  </programme>
-  <programme start="20261225185900 +0300" stop="20261225190000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225190000 +0300" stop="20261225195900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Caz Kulübü</title>
-  </programme>
-  <programme start="20261225195900 +0300" stop="20261225200000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225200000 +0300" stop="20261225213000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">CSO Konserleri</title>
-  </programme>
-  <programme start="20261225213000 +0300" stop="20261225215900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Küçük Konser</title>
-  </programme>
-  <programme start="20261225215900 +0300" stop="20261225220000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
-  </programme>
-  <programme start="20261225220000 +0300" stop="20261225220500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225220500 +0300" stop="20261225230000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Ses Tiryakisi</title>
-  </programme>
-  <programme start="20261225230000 +0300" stop="20261225235900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Mavi Nota</title>
-  </programme>
-  <programme start="20261225235900 +0300" stop="20261226000000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
-    <title lang="tr">Tanıtım</title>
+  <programme start="20270101120000 +0300" stop="20270102000000 +0300" channel="trt.radyo.memleketim-fm">
+    <title lang="tr">24 Saat Kesintisiz Müzik 5</title>
   </programme>
   <programme start="20261226000000 +0300" stop="20261226005900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
     <title lang="tr">Gece ve Müzik</title>
@@ -1837,20 +1738,113 @@
   <programme start="20261231235900 +0300" stop="20270101000000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
     <title lang="tr">Tanıtım</title>
   </programme>
-  <programme start="20261225100500 +0300" stop="20261225110000 +0300" channel="trt.radyo.trabzon-radyosu">
-    <title lang="tr">Bölge Gündemi</title>
+  <programme start="20270101000000 +0300" stop="20270101005900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Gece ve Müzik</title>
   </programme>
-  <programme start="20261225110000 +0300" stop="20261225130000 +0300" channel="trt.radyo.trabzon-radyosu">
-    <title lang="tr">Hayatın İçinden</title>
+  <programme start="20270101005900 +0300" stop="20270101010000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
   </programme>
-  <programme start="20261225130000 +0300" stop="20261225150700 +0300" channel="trt.radyo.trabzon-radyosu">
-    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
+  <programme start="20270101010000 +0300" stop="20270101070000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Ebu Euroclassıc Notturno</title>
   </programme>
-  <programme start="20261225150700 +0300" stop="20261225160000 +0300" channel="trt.radyo.trabzon-radyosu">
-    <title lang="tr">Genç Yaşam</title>
+  <programme start="20270101070000 +0300" stop="20270101070500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225160000 +0300" stop="20261226100500 +0300" channel="trt.radyo.trabzon-radyosu">
-    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
+  <programme start="20270101070500 +0300" stop="20270101080000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Radyo 3 Günışığı</title>
+  </programme>
+  <programme start="20270101080000 +0300" stop="20270101085900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Radyo 3 Sabah</title>
+  </programme>
+  <programme start="20270101085900 +0300" stop="20270101090000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101090000 +0300" stop="20270101095900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Klasik Müzikle Dünya Turu</title>
+  </programme>
+  <programme start="20270101095900 +0300" stop="20270101100000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101100000 +0300" stop="20270101105900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Dünya Sahne Ve Stüdyolarından</title>
+  </programme>
+  <programme start="20270101105900 +0300" stop="20270101110000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101110000 +0300" stop="20270101115900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Saklı Notalar</title>
+  </programme>
+  <programme start="20270101115900 +0300" stop="20270101120000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101120000 +0300" stop="20270101120500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101120500 +0300" stop="20270101130000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">İklimlere Yolculuk</title>
+  </programme>
+  <programme start="20270101130000 +0300" stop="20270101135900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Notaların Ardındaki Hikâyeler</title>
+  </programme>
+  <programme start="20270101135900 +0300" stop="20270101140000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101140000 +0300" stop="20270101145900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Yorumlar Yorumcular</title>
+  </programme>
+  <programme start="20270101145900 +0300" stop="20270101150000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101150000 +0300" stop="20270101155900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Şarkılar Ne Söyler</title>
+  </programme>
+  <programme start="20270101155900 +0300" stop="20270101160000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101160000 +0300" stop="20270101165900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Dünya Hali</title>
+  </programme>
+  <programme start="20270101165900 +0300" stop="20270101170000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101170000 +0300" stop="20270101170500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101170500 +0300" stop="20270101180000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">İleri Frekans</title>
+  </programme>
+  <programme start="20270101180000 +0300" stop="20270101185900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Pop Durock</title>
+  </programme>
+  <programme start="20270101185900 +0300" stop="20270101190000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101190000 +0300" stop="20270101195900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Caz Kulübü</title>
+  </programme>
+  <programme start="20270101195900 +0300" stop="20270101200000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101200000 +0300" stop="20270101213000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">CSO Konserleri</title>
+  </programme>
+  <programme start="20270101213000 +0300" stop="20270101215900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Küçük Konser</title>
+  </programme>
+  <programme start="20270101215900 +0300" stop="20270101220000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
+  </programme>
+  <programme start="20270101220000 +0300" stop="20270101220500 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101220500 +0300" stop="20270101230000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Ses Tiryakisi</title>
+  </programme>
+  <programme start="20270101230000 +0300" stop="20270101235900 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Mavi Nota</title>
+  </programme>
+  <programme start="20270101235900 +0300" stop="20270102000000 +0300" channel="trt.radyo.radyo-3-klasik-caz-rock-pop-ve-dunya-muzigi">
+    <title lang="tr">Tanıtım</title>
   </programme>
   <programme start="20261226100500 +0300" stop="20261226110000 +0300" channel="trt.radyo.trabzon-radyosu">
     <title lang="tr">Bölge Gündemi</title>
@@ -1930,71 +1924,23 @@
   <programme start="20261231160000 +0300" stop="20270101100500 +0300" channel="trt.radyo.trabzon-radyosu">
     <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225010000 +0300" stop="20261225010500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Haberler</title>
+  <programme start="20270101100500 +0300" stop="20270101110000 +0300" channel="trt.radyo.trabzon-radyosu">
+    <title lang="tr">Bölge Gündemi</title>
   </programme>
-  <programme start="20261225010500 +0300" stop="20261225020500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Akustik Performans (Tekrar) (Ankara)</title>
+  <programme start="20270101110000 +0300" stop="20270101120000 +0300" channel="trt.radyo.trabzon-radyosu">
+    <title lang="tr">Hayatın İçinden</title>
   </programme>
-  <programme start="20261225020500 +0300" stop="20261225070000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">TRT FM Geceden Sabaha ( Hafta İçi)</title>
+  <programme start="20270101120000 +0300" stop="20270101130000 +0300" channel="trt.radyo.trabzon-radyosu">
+    <title lang="tr">İstek Saati</title>
   </programme>
-  <programme start="20261225070000 +0300" stop="20261225070500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Haberler</title>
+  <programme start="20270101130000 +0300" stop="20270101150700 +0300" channel="trt.radyo.trabzon-radyosu">
+    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
-  <programme start="20261225070500 +0300" stop="20261225100000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Uyandırma Servisi</title>
+  <programme start="20270101150700 +0300" stop="20270101160000 +0300" channel="trt.radyo.trabzon-radyosu">
+    <title lang="tr">Genç Yaşam</title>
   </programme>
-  <programme start="20261225100000 +0300" stop="20261225100500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225100500 +0300" stop="20261225120000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Her Şey 10'da</title>
-  </programme>
-  <programme start="20261225120000 +0300" stop="20261225130000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Hepsi Hit</title>
-  </programme>
-  <programme start="20261225130000 +0300" stop="20261225140000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Frekans</title>
-  </programme>
-  <programme start="20261225140000 +0300" stop="20261225140500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225140500 +0300" stop="20261225150000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Frekans</title>
-  </programme>
-  <programme start="20261225150000 +0300" stop="20261225160000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">TRT FM Tempo</title>
-  </programme>
-  <programme start="20261225160000 +0300" stop="20261225160500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225160500 +0300" stop="20261225163300 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Pop Express</title>
-  </programme>
-  <programme start="20261225163300 +0300" stop="20261225170000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Pop Express</title>
-  </programme>
-  <programme start="20261225170000 +0300" stop="20261225170500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225170500 +0300" stop="20261225190000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Son Durak</title>
-  </programme>
-  <programme start="20261225190000 +0300" stop="20261225191000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">TRT FM EN 40 (kısa)</title>
-  </programme>
-  <programme start="20261225191000 +0300" stop="20261225210000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Kaçış Rampası</title>
-  </programme>
-  <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Akustik Performans</title>
-  </programme>
-  <programme start="20261225220000 +0300" stop="20261225230000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">TRT FM Slow</title>
-  </programme>
-  <programme start="20261225230000 +0300" stop="20261226010000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
-    <title lang="tr">Yakamoz</title>
+  <programme start="20270101160000 +0300" stop="20270102100500 +0300" channel="trt.radyo.trabzon-radyosu">
+    <title lang="tr">TRT Radyo 1 Ortak Yayını</title>
   </programme>
   <programme start="20261226010000 +0300" stop="20261226010500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Haberler</title>
@@ -2392,80 +2338,71 @@
   <programme start="20261231230000 +0300" stop="20270101010000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Metin Şentürk İle Gönülden Gönüle</title>
   </programme>
-  <programme start="20261225000000 +0300" stop="20261225005500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Akustik Nağme</title>
-  </programme>
-  <programme start="20261225005500 +0300" stop="20261225025000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Geçmiş Zaman Olur ki</title>
-  </programme>
-  <programme start="20261225025000 +0300" stop="20261225035000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Müzik Keyfi</title>
-  </programme>
-  <programme start="20261225035000 +0300" stop="20261225051500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Müzik Keyfi</title>
-  </programme>
-  <programme start="20261225051500 +0300" stop="20261225070000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Şarkılardan Seçmeler</title>
-  </programme>
-  <programme start="20261225070000 +0300" stop="20261225070500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+  <programme start="20270101010000 +0300" stop="20270101010500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225070500 +0300" stop="20261225100000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Sabahın Nağmesi</title>
+  <programme start="20270101010500 +0300" stop="20270101020500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Akustik Performans</title>
   </programme>
-  <programme start="20261225100000 +0300" stop="20261225100500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+  <programme start="20270101020500 +0300" stop="20270101070000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">TRT FM Geceden Sabaha ( Hafta İçi)</title>
+  </programme>
+  <programme start="20270101070000 +0300" stop="20270101070500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225100500 +0300" stop="20261225120000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Geçmiş Zaman Olur ki</title>
+  <programme start="20270101070500 +0300" stop="20270101100000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Uyandırma Servisi</title>
   </programme>
-  <programme start="20261225120000 +0300" stop="20261225120500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+  <programme start="20270101100000 +0300" stop="20270101100500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225120500 +0300" stop="20261225130000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Hoş Sada</title>
+  <programme start="20270101100500 +0300" stop="20270101120000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Her Şey 10'da</title>
   </programme>
-  <programme start="20261225130000 +0300" stop="20261225140000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Zirvedeki Şarkılar</title>
+  <programme start="20270101120000 +0300" stop="20270101140000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Frekans</title>
   </programme>
-  <programme start="20261225140000 +0300" stop="20261225140500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+  <programme start="20270101140000 +0300" stop="20270101140500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225140500 +0300" stop="20261225150000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Stüdyo Nağme</title>
+  <programme start="20270101140500 +0300" stop="20270101150000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Hepsi Hit</title>
   </programme>
-  <programme start="20261225150000 +0300" stop="20261225160000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Müzik Keyfi</title>
+  <programme start="20270101150000 +0300" stop="20270101153000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Metronom</title>
   </programme>
-  <programme start="20261225160000 +0300" stop="20261225160500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+  <programme start="20270101153000 +0300" stop="20270101160000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Metronom</title>
+  </programme>
+  <programme start="20270101160000 +0300" stop="20270101160500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225160500 +0300" stop="20261225173000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Müzik Keyfi</title>
+  <programme start="20270101160500 +0300" stop="20270101163000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Pop Express</title>
   </programme>
-  <programme start="20261225173000 +0300" stop="20261225180000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Fasıl</title>
+  <programme start="20270101163000 +0300" stop="20270101170000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Pop Express</title>
   </programme>
-  <programme start="20261225180000 +0300" stop="20261225180500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+  <programme start="20270101170000 +0300" stop="20270101170500 +0300" channel="trt.radyo.trt-fm-turkce-pop">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225180500 +0300" stop="20261225190000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Akustik Nağme</title>
+  <programme start="20270101170500 +0300" stop="20270101190000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Son Durak</title>
   </programme>
-  <programme start="20261225190000 +0300" stop="20261225210000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Akşamın Sesi</title>
+  <programme start="20270101190000 +0300" stop="20270101191000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">TRT FM En 40</title>
   </programme>
-  <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Zamanın Şarkıları</title>
+  <programme start="20270101191000 +0300" stop="20270101210000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Kaçış Rampası</title>
   </programme>
-  <programme start="20261225220000 +0300" stop="20261225223000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Musiki Sandığımız</title>
+  <programme start="20270101210000 +0300" stop="20270101220000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Akustik Performans</title>
   </programme>
-  <programme start="20261225223000 +0300" stop="20261225230000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Tasavvuf Musikisi</title>
+  <programme start="20270101220000 +0300" stop="20270101230000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">TRT FM Slow</title>
   </programme>
-  <programme start="20261225230000 +0300" stop="20261226000000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
-    <title lang="tr">Yıldızlar Altında</title>
+  <programme start="20270101230000 +0300" stop="20270102010000 +0300" channel="trt.radyo.trt-fm-turkce-pop">
+    <title lang="tr">Yakamoz</title>
   </programme>
   <programme start="20261226000000 +0300" stop="20261226005500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
     <title lang="tr">Akustik Nağme</title>
@@ -2917,56 +2854,89 @@
   <programme start="20261231230000 +0300" stop="20270101000000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
     <title lang="tr">Yıldızlar Altında</title>
   </programme>
-  <programme start="20261225000000 +0300" stop="20261225100000 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
+  <programme start="20270101000000 +0300" stop="20270101005500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Akustik Nağme</title>
   </programme>
-  <programme start="20261225100000 +0300" stop="20261225100500 +0300" channel="trt.radyo.trt-radyo-haber">
+  <programme start="20270101005500 +0300" stop="20270101015000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Hoş Sada</title>
+  </programme>
+  <programme start="20270101015000 +0300" stop="20270101034500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Esinti</title>
+  </programme>
+  <programme start="20270101034500 +0300" stop="20270101044500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Esinti</title>
+  </programme>
+  <programme start="20270101044500 +0300" stop="20270101054500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Müzik Keyfi</title>
+  </programme>
+  <programme start="20270101054500 +0300" stop="20270101070000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Şarkılardan Seçmeler</title>
+  </programme>
+  <programme start="20270101070000 +0300" stop="20270101070500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225100500 +0300" stop="20261225100700 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Güvenli Yolculuk</title>
+  <programme start="20270101070500 +0300" stop="20270101095000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Sabahın Nağmesi</title>
   </programme>
-  <programme start="20261225100700 +0300" stop="20261225110000 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Ajans</title>
+  <programme start="20270101095000 +0300" stop="20270101100000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Şarkım, Türküm, Gazelim</title>
   </programme>
-  <programme start="20261225110000 +0300" stop="20261225110300 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Soralım Bakalım</title>
+  <programme start="20270101100000 +0300" stop="20270101100500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225110300 +0300" stop="20261225115800 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Gündem Spor</title>
+  <programme start="20270101100500 +0300" stop="20270101120000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Esinti</title>
   </programme>
-  <programme start="20261225115800 +0300" stop="20261225120000 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Güvenli Yolculuk</title>
+  <programme start="20270101120000 +0300" stop="20270101120500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225120000 +0300" stop="20261225130000 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Haber Yorum</title>
+  <programme start="20270101120500 +0300" stop="20270101130000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Hoş Sada</title>
   </programme>
-  <programme start="20261225130000 +0300" stop="20261225135500 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
+  <programme start="20270101130000 +0300" stop="20270101140000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Esinti</title>
   </programme>
-  <programme start="20261225135500 +0300" stop="20261225135600 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Boş Alan Reklam</title>
+  <programme start="20270101140000 +0300" stop="20270101140500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225135600 +0300" stop="20261225165700 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
+  <programme start="20270101140500 +0300" stop="20270101150000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Stüdyo Nağme</title>
   </programme>
-  <programme start="20261225165700 +0300" stop="20261225170000 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Ailenin Sesinde Bugün</title>
+  <programme start="20270101150000 +0300" stop="20270101160000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Müzik Keyfi</title>
   </programme>
-  <programme start="20261225170000 +0300" stop="20261225180100 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Kültür Yolu</title>
+  <programme start="20270101160000 +0300" stop="20270101160500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225180100 +0300" stop="20261225180300 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Sporun Unutulmayanları</title>
+  <programme start="20270101160500 +0300" stop="20270101170000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Bir Piyano Bir Gitar</title>
   </programme>
-  <programme start="20261225180300 +0300" stop="20261225185500 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Gün Ötesi (R-1 Ortak)</title>
+  <programme start="20270101170000 +0300" stop="20270101173000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Müzik Keyfi</title>
   </programme>
-  <programme start="20261225185500 +0300" stop="20261225190000 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">Sağlıklı Yaşam</title>
+  <programme start="20270101173000 +0300" stop="20270101180000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Fasıl</title>
   </programme>
-  <programme start="20261225190000 +0300" stop="20261225230000 +0300" channel="trt.radyo.trt-radyo-haber">
-    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
+  <programme start="20270101180000 +0300" stop="20270101180500 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101180500 +0300" stop="20270101190000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Akustik Nağme</title>
+  </programme>
+  <programme start="20270101190000 +0300" stop="20270101210000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Akşamın Sesi</title>
+  </programme>
+  <programme start="20270101210000 +0300" stop="20270101220000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Zamanın Şarkıları</title>
+  </programme>
+  <programme start="20270101220000 +0300" stop="20270101223000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Musiki Sandığımız</title>
+  </programme>
+  <programme start="20270101223000 +0300" stop="20270101230000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Tasavvuf Musikisi</title>
+  </programme>
+  <programme start="20270101230000 +0300" stop="20270102000000 +0300" channel="trt.radyo.trt-nagme-turk-sanat-muzigi">
+    <title lang="tr">Yıldızlar Altında</title>
   </programme>
   <programme start="20261226100000 +0300" stop="20261227100000 +0300" channel="trt.radyo.trt-radyo-haber">
     <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
@@ -3178,47 +3148,53 @@
   <programme start="20261231190000 +0300" stop="20261231230000 +0300" channel="trt.radyo.trt-radyo-haber">
     <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
   </programme>
-  <programme start="20261225000000 +0300" stop="20261225050000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Müzik Yayını</title>
+  <programme start="20270101000000 +0300" stop="20270101100000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
   </programme>
-  <programme start="20261225050000 +0300" stop="20261225060000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Xitma Quranê</title>
+  <programme start="20270101100000 +0300" stop="20270101100500 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225060000 +0300" stop="20261225070000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Müzik Yayını</title>
+  <programme start="20270101100500 +0300" stop="20270101100800 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Güvenli Sürüş (R-1 Ortak)</title>
   </programme>
-  <programme start="20261225070000 +0300" stop="20261225080000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Müzik Yayını</title>
+  <programme start="20270101100800 +0300" stop="20270101110500 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Ajans</title>
   </programme>
-  <programme start="20261225080000 +0300" stop="20261225100000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Roniya Rojê</title>
+  <programme start="20270101110500 +0300" stop="20270101115700 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Gündem Spor</title>
   </programme>
-  <programme start="20261225100000 +0300" stop="20261225120000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Soranların Sesi</title>
+  <programme start="20270101115700 +0300" stop="20270101120000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Güvenli Sürüş (R-1 Ortak)</title>
   </programme>
-  <programme start="20261225120000 +0300" stop="20261225140000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Reng û Deng</title>
+  <programme start="20270101120000 +0300" stop="20270101130000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Haber Yorum</title>
   </programme>
-  <programme start="20261225140000 +0300" stop="20261225150000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Derman</title>
+  <programme start="20270101130000 +0300" stop="20270101135700 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
   </programme>
-  <programme start="20261225150000 +0300" stop="20261225160000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Ez Zanim</title>
+  <programme start="20270101135700 +0300" stop="20270101140000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Dünyayı Anlama Klavuzu</title>
   </programme>
-  <programme start="20261225160000 +0300" stop="20261225170000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Pirsên Olî</title>
+  <programme start="20270101140000 +0300" stop="20270101160000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
   </programme>
-  <programme start="20261225170000 +0300" stop="20261225190000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Roniya Êvarê</title>
+  <programme start="20270101160000 +0300" stop="20270101165700 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Ekonomi Masası</title>
   </programme>
-  <programme start="20261225190000 +0300" stop="20261225200000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Nûçe</title>
+  <programme start="20270101165700 +0300" stop="20270101170000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Güvenli Sürüş (R-1 Ortak)</title>
   </programme>
-  <programme start="20261225200000 +0300" stop="20261225210000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Müzik Yayını</title>
+  <programme start="20270101170000 +0300" stop="20270101180000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Kültür Yolu</title>
   </programme>
-  <programme start="20261225210000 +0300" stop="20261226000000 +0300" channel="trt.radyo.trt-radyo-kurdi">
-    <title lang="tr">Müzik Yayını</title>
+  <programme start="20270101180000 +0300" stop="20270101180300 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Gölgede Kalmış Bilgiler (R-1 Ortak)</title>
+  </programme>
+  <programme start="20270101180300 +0300" stop="20270101190000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">Gün Ötesi (R-1 Ortak)</title>
+  </programme>
+  <programme start="20270101190000 +0300" stop="20270101230000 +0300" channel="trt.radyo.trt-radyo-haber">
+    <title lang="tr">TRT Haber Televizyonu ile Ortak Yayın</title>
   </programme>
   <programme start="20261226000000 +0300" stop="20261226050000 +0300" channel="trt.radyo.trt-radyo-kurdi">
     <title lang="tr">Müzik Yayını</title>
@@ -3471,96 +3447,6 @@
   </programme>
   <programme start="20261231220000 +0300" stop="20270101000000 +0300" channel="trt.radyo.trt-radyo-kurdi">
     <title lang="tr">Müzik Yayını</title>
-  </programme>
-  <programme start="20261225000000 +0300" stop="20261225010000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Gece Ezgileri</title>
-  </programme>
-  <programme start="20261225010000 +0300" stop="20261225020000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkü Evi</title>
-  </programme>
-  <programme start="20261225020000 +0300" stop="20261225025500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkü Keyfi</title>
-  </programme>
-  <programme start="20261225025500 +0300" stop="20261225030000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Benim Türküm</title>
-  </programme>
-  <programme start="20261225030000 +0300" stop="20261225060000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkülerden Seçmeler (THM)</title>
-  </programme>
-  <programme start="20261225060000 +0300" stop="20261225070000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Seher Yeli</title>
-  </programme>
-  <programme start="20261225070000 +0300" stop="20261225070500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225070500 +0300" stop="20261225095500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">TRT Türkü'de Sabah</title>
-  </programme>
-  <programme start="20261225095500 +0300" stop="20261225100000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Bir Kelime Bir Türkü</title>
-  </programme>
-  <programme start="20261225100000 +0300" stop="20261225100500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225100500 +0300" stop="20261225105500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkü Keyfi</title>
-  </programme>
-  <programme start="20261225105500 +0300" stop="20261225110000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Benim Türküm</title>
-  </programme>
-  <programme start="20261225110000 +0300" stop="20261225120000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Yurttan Sesler</title>
-  </programme>
-  <programme start="20261225120000 +0300" stop="20261225120500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225120500 +0300" stop="20261225130000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkülerle Gün Ortası</title>
-  </programme>
-  <programme start="20261225130000 +0300" stop="20261225140000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Bizim Eller</title>
-  </programme>
-  <programme start="20261225140000 +0300" stop="20261225140500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225140500 +0300" stop="20261225150000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkü Diyarı</title>
-  </programme>
-  <programme start="20261225150000 +0300" stop="20261225160000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Karadeniz'den</title>
-  </programme>
-  <programme start="20261225160000 +0300" stop="20261225160500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225160500 +0300" stop="20261225170000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Akdeniz'in Renkleri</title>
-  </programme>
-  <programme start="20261225170000 +0300" stop="20261225180000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Çukurova'dan</title>
-  </programme>
-  <programme start="20261225180000 +0300" stop="20261225180500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225180500 +0300" stop="20261225181000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkü Sözlüğü</title>
-  </programme>
-  <programme start="20261225181000 +0300" stop="20261225200000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkü Akşamı</title>
-  </programme>
-  <programme start="20261225200000 +0300" stop="20261225210000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Radyo Sanatçıları Konseri</title>
-  </programme>
-  <programme start="20261225210000 +0300" stop="20261225220000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Türkü Evi</title>
-  </programme>
-  <programme start="20261225220000 +0300" stop="20261225223000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Bir Çift Söz</title>
-  </programme>
-  <programme start="20261225223000 +0300" stop="20261225233000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Zirvedeki Türküler</title>
-  </programme>
-  <programme start="20261225233000 +0300" stop="20261226000000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
-    <title lang="tr">Aşıklarımız</title>
   </programme>
   <programme start="20261226000000 +0300" stop="20261226010000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Gece Ezgileri</title>
@@ -4114,233 +4000,95 @@
   <programme start="20261231233000 +0300" stop="20270101000000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Ozanların Dilinden</title>
   </programme>
-  <programme start="20261225000000 +0300" stop="20261225004500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Şiir Perisi</title>
+  <programme start="20270101000000 +0300" stop="20270101010000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Gece Ezgileri</title>
   </programme>
-  <programme start="20261225004500 +0300" stop="20261225005500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Halk Sazlarından Ezgiler</title>
+  <programme start="20270101010000 +0300" stop="20270101015500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkü Keyfi</title>
   </programme>
-  <programme start="20261225005500 +0300" stop="20261225010000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  <programme start="20270101015500 +0300" stop="20270101020000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Benim Türküm</title>
   </programme>
-  <programme start="20261225010000 +0300" stop="20261225010500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+  <programme start="20270101020000 +0300" stop="20270101030000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkü Evi</title>
+  </programme>
+  <programme start="20270101030000 +0300" stop="20270101060000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkülerden Seçmeler (THM)</title>
+  </programme>
+  <programme start="20270101060000 +0300" stop="20270101070000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Seher Yeli</title>
+  </programme>
+  <programme start="20270101070000 +0300" stop="20270101070500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225010500 +0300" stop="20261225014000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Ekonomi Penceresi</title>
+  <programme start="20270101070500 +0300" stop="20270101095300 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">TRT Türkü'de Sabah</title>
   </programme>
-  <programme start="20261225014000 +0300" stop="20261225014500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Türk Dil Kurumu Sunar</title>
+  <programme start="20270101095300 +0300" stop="20270101095800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Bir Kelime Bir Türkü</title>
   </programme>
-  <programme start="20261225014500 +0300" stop="20261225020000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Müzikle 15 Dakika</title>
-  </programme>
-  <programme start="20261225020000 +0300" stop="20261225023000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Gündem Enerji</title>
-  </programme>
-  <programme start="20261225023000 +0300" stop="20261225023500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Kas Hafızası</title>
-  </programme>
-  <programme start="20261225023500 +0300" stop="20261225030000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Melodi Rüzgarı</title>
-  </programme>
-  <programme start="20261225030000 +0300" stop="20261225030500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+  <programme start="20270101100000 +0300" stop="20270101100500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225030500 +0300" stop="20261225033500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Türkiye'den Bakış</title>
+  <programme start="20270101100500 +0300" stop="20270101105300 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkü Keyfi</title>
   </programme>
-  <programme start="20261225033500 +0300" stop="20261225034000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Oyunumuzun Başlamasına 5' Var</title>
+  <programme start="20270101105300 +0300" stop="20270101105800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Benim Türküm</title>
   </programme>
-  <programme start="20261225034000 +0300" stop="20261225035500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Müzikle 15 Dakika</title>
+  <programme start="20270101110000 +0300" stop="20270101120000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Yurttan Sesler</title>
   </programme>
-  <programme start="20261225035500 +0300" stop="20261225040000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
-  </programme>
-  <programme start="20261225040000 +0300" stop="20261225045500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">90'lar Rüzgarı</title>
-  </programme>
-  <programme start="20261225045500 +0300" stop="20261225050000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Tanıtım / Kısa Belgesel</title>
-  </programme>
-  <programme start="20261225050000 +0300" stop="20261225050500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+  <programme start="20270101120000 +0300" stop="20270101120500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225050500 +0300" stop="20261225053500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Şehir ve Modern</title>
+  <programme start="20270101120500 +0300" stop="20270101125800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkülerle Anadolu</title>
   </programme>
-  <programme start="20261225053500 +0300" stop="20261225054000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Gümüş Perdede 5 dakika</title>
+  <programme start="20270101130000 +0300" stop="20270101135800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkülerle Anadolu</title>
   </programme>
-  <programme start="20261225054000 +0300" stop="20261225055500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Müzikle 15 Dakika</title>
-  </programme>
-  <programme start="20261225055500 +0300" stop="20261225060000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
-  </programme>
-  <programme start="20261225060000 +0300" stop="20261225065000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Ezgilerle Gezinti</title>
-  </programme>
-  <programme start="20261225065000 +0300" stop="20261225065500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Tanıtım Müziği</title>
-  </programme>
-  <programme start="20261225065500 +0300" stop="20261225070000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">İstiklal Marşı-Açılış Anonsu</title>
-  </programme>
-  <programme start="20261225070000 +0300" stop="20261225070500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+  <programme start="20270101140000 +0300" stop="20270101140500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225070500 +0300" stop="20261225073000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Türk Pop Müziği</title>
+  <programme start="20270101140500 +0300" stop="20270101145800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkülerle Anadolu</title>
   </programme>
-  <programme start="20261225073000 +0300" stop="20261225075500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+  <programme start="20270101150000 +0300" stop="20270101155800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkülerle Anadolu</title>
+  </programme>
+  <programme start="20270101160000 +0300" stop="20270101160500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225075500 +0300" stop="20261225080000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Türk Dil Kurumu Sunar</title>
+  <programme start="20270101160500 +0300" stop="20270101165800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkülerle Anadolu</title>
   </programme>
-  <programme start="20261225080000 +0300" stop="20261225082000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Aynı Çatı Altında</title>
+  <programme start="20270101170000 +0300" stop="20270101175800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkülerle Anadolu (ÇUKUROVA)</title>
   </programme>
-  <programme start="20261225082000 +0300" stop="20261225085000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Melodili Dakikalar</title>
-  </programme>
-  <programme start="20261225085000 +0300" stop="20261225085500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Kas Hafızası</title>
-  </programme>
-  <programme start="20261225085500 +0300" stop="20261225090000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Tanıtım / Kısa Belgesel</title>
-  </programme>
-  <programme start="20261225090000 +0300" stop="20261225090500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+  <programme start="20270101180000 +0300" stop="20270101180500 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
     <title lang="tr">Haberler</title>
   </programme>
-  <programme start="20261225090500 +0300" stop="20261225092000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Türk Yurdunun Misafirleri</title>
+  <programme start="20270101180500 +0300" stop="20270101200000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkü Akşamı</title>
   </programme>
-  <programme start="20261225092000 +0300" stop="20261225095000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Müzik Mevsimi</title>
+  <programme start="20270101200000 +0300" stop="20270101205800 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Bir Bağlama Bir Gitar</title>
   </programme>
-  <programme start="20261225095000 +0300" stop="20261225095500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Mavi Sesler</title>
+  <programme start="20270101210000 +0300" stop="20270101220000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkü Evi</title>
   </programme>
-  <programme start="20261225095500 +0300" stop="20261225100000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  <programme start="20270101220000 +0300" stop="20270101223000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Türkünün Belleği</title>
   </programme>
-  <programme start="20261225100000 +0300" stop="20261225100500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
+  <programme start="20270101223000 +0300" stop="20270101230000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Zamansız Ezgiler</title>
   </programme>
-  <programme start="20261225100500 +0300" stop="20261225110000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Memleket Treni</title>
+  <programme start="20270101230000 +0300" stop="20270101233000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Azerbaycan Rüzgarı</title>
   </programme>
-  <programme start="20261225110000 +0300" stop="20261225110500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225110500 +0300" stop="20261225115500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Sabah Ajansı</title>
-  </programme>
-  <programme start="20261225115500 +0300" stop="20261225120000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Gümüş Perdede 5 dakika</title>
-  </programme>
-  <programme start="20261225120000 +0300" stop="20261225120500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225120500 +0300" stop="20261225123500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Ankara Manzarası</title>
-  </programme>
-  <programme start="20261225123500 +0300" stop="20261225130000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Müzik Kutusu</title>
-  </programme>
-  <programme start="20261225130000 +0300" stop="20261225130500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225130500 +0300" stop="20261225134500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Lale ve Gül</title>
-  </programme>
-  <programme start="20261225134500 +0300" stop="20261225140000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Müzikle 15 Dakika</title>
-  </programme>
-  <programme start="20261225140000 +0300" stop="20261225140500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225140500 +0300" stop="20261225143500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Anadolu Mayası</title>
-  </programme>
-  <programme start="20261225143500 +0300" stop="20261225145500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Müzik Treni</title>
-  </programme>
-  <programme start="20261225145500 +0300" stop="20261225150000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Oyunumuzun Başlamasına 5' Var</title>
-  </programme>
-  <programme start="20261225150000 +0300" stop="20261225150500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225150500 +0300" stop="20261225154000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Enerji Masası</title>
-  </programme>
-  <programme start="20261225154000 +0300" stop="20261225160000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Gönülaydın</title>
-  </programme>
-  <programme start="20261225160000 +0300" stop="20261225160500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225160500 +0300" stop="20261225163500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Anadolu Tıbbının İzinde</title>
-  </programme>
-  <programme start="20261225163500 +0300" stop="20261225165500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Rayların Belleği</title>
-  </programme>
-  <programme start="20261225165500 +0300" stop="20261225170000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
-  </programme>
-  <programme start="20261225170000 +0300" stop="20261225170500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225170500 +0300" stop="20261225175500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Türk Elinden Tar Telinden</title>
-  </programme>
-  <programme start="20261225175500 +0300" stop="20261225180500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Tanıtım / Kısa Belgesel</title>
-  </programme>
-  <programme start="20261225180500 +0300" stop="20261225185500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Günün Özeti</title>
-  </programme>
-  <programme start="20261225185500 +0300" stop="20261225190000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Tanıtım / Kısa Belgesel</title>
-  </programme>
-  <programme start="20261225190000 +0300" stop="20261225192500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225192500 +0300" stop="20261225195500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Atalardan Armağan</title>
-  </programme>
-  <programme start="20261225195500 +0300" stop="20261225200000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
-  </programme>
-  <programme start="20261225200000 +0300" stop="20261225205500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Melodili Dakikalar</title>
-  </programme>
-  <programme start="20261225205500 +0300" stop="20261225210000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Tanıtım / Kısa Belgesel</title>
-  </programme>
-  <programme start="20261225210000 +0300" stop="20261225210500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225210500 +0300" stop="20261225220000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Her Telden</title>
-  </programme>
-  <programme start="20261225220000 +0300" stop="20261225230000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Akşamın Adresi</title>
-  </programme>
-  <programme start="20261225230000 +0300" stop="20261225231500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Haberler</title>
-  </programme>
-  <programme start="20261225231500 +0300" stop="20261225233500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Arkası Yarın</title>
-  </programme>
-  <programme start="20261225233500 +0300" stop="20261226000000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
-    <title lang="tr">Türk Pop Müziği</title>
+  <programme start="20270101233000 +0300" stop="20270102000000 +0300" channel="trt.radyo.trt-turku-turk-halk-muzigi">
+    <title lang="tr">Aşıklarımız</title>
   </programme>
   <programme start="20261226000000 +0300" stop="20261226001500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
     <title lang="tr">Türk Yurdunun Misafirleri</title>
@@ -5702,6 +5450,231 @@
     <title lang="tr">Arkası Yarın</title>
   </programme>
   <programme start="20261231233500 +0300" stop="20270101000000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Türk Pop Müziği</title>
+  </programme>
+  <programme start="20270101000000 +0300" stop="20270101005500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Şiir Perisi</title>
+  </programme>
+  <programme start="20270101005500 +0300" stop="20270101010000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  </programme>
+  <programme start="20270101010000 +0300" stop="20270101010500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101010500 +0300" stop="20270101014000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Ekonomi Penceresi</title>
+  </programme>
+  <programme start="20270101014000 +0300" stop="20270101020000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Melodi Rüzgarı</title>
+  </programme>
+  <programme start="20270101020000 +0300" stop="20270101023000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Gündem Enerji</title>
+  </programme>
+  <programme start="20270101023000 +0300" stop="20270101030000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzik Gezegeni</title>
+  </programme>
+  <programme start="20270101030000 +0300" stop="20270101030500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101030500 +0300" stop="20270101033500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Türkiye'den Bakış</title>
+  </programme>
+  <programme start="20270101033500 +0300" stop="20270101035500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzik Kutusu</title>
+  </programme>
+  <programme start="20270101035500 +0300" stop="20270101040000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  </programme>
+  <programme start="20270101040000 +0300" stop="20270101045500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Gönülaydın</title>
+  </programme>
+  <programme start="20270101045500 +0300" stop="20270101050000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Tanıtım / Kısa Belgesel</title>
+  </programme>
+  <programme start="20270101050000 +0300" stop="20270101050500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101050500 +0300" stop="20270101051000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Türk Dil Kurumu Sunar</title>
+  </programme>
+  <programme start="20270101051000 +0300" stop="20270101055500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Tatlı Notalar</title>
+  </programme>
+  <programme start="20270101055500 +0300" stop="20270101060000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  </programme>
+  <programme start="20270101060000 +0300" stop="20270101065000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Solistlerden Seçmeler</title>
+  </programme>
+  <programme start="20270101065000 +0300" stop="20270101065500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Tanıtım Müziği</title>
+  </programme>
+  <programme start="20270101065500 +0300" stop="20270101070000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">İstiklal Marşı-Açılış Anonsu</title>
+  </programme>
+  <programme start="20270101070000 +0300" stop="20270101070500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101070500 +0300" stop="20270101073000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Türk Pop Müziği</title>
+  </programme>
+  <programme start="20270101073000 +0300" stop="20270101075500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101075500 +0300" stop="20270101080000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Kas Hafızası</title>
+  </programme>
+  <programme start="20270101080000 +0300" stop="20270101085000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Yeşilçam Müzikleri</title>
+  </programme>
+  <programme start="20270101085000 +0300" stop="20270101085500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Felsefeye Beş var</title>
+  </programme>
+  <programme start="20270101085500 +0300" stop="20270101090000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Tanıtım / Kısa Belgesel</title>
+  </programme>
+  <programme start="20270101090000 +0300" stop="20270101090500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101090500 +0300" stop="20270101092500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Aynı Çatı Altında</title>
+  </programme>
+  <programme start="20270101092500 +0300" stop="20270101095000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzik Mevsimi</title>
+  </programme>
+  <programme start="20270101095000 +0300" stop="20270101095500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Türk Dil Kurumu Sunar</title>
+  </programme>
+  <programme start="20270101095500 +0300" stop="20270101100000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  </programme>
+  <programme start="20270101100000 +0300" stop="20270101100500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101100500 +0300" stop="20270101110000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Memleket Treni</title>
+  </programme>
+  <programme start="20270101110000 +0300" stop="20270101110500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101110500 +0300" stop="20270101115500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Sabah Ajansı</title>
+  </programme>
+  <programme start="20270101115500 +0300" stop="20270101115700 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Türkçesi Varken</title>
+  </programme>
+  <programme start="20270101115700 +0300" stop="20270101120000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Bir Dünya Mektup</title>
+  </programme>
+  <programme start="20270101120000 +0300" stop="20270101120500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101120500 +0300" stop="20270101124500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Hukuk ve Diplomasi</title>
+  </programme>
+  <programme start="20270101124500 +0300" stop="20270101130000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzikle 15 Dakika</title>
+  </programme>
+  <programme start="20270101130000 +0300" stop="20270101130500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101130500 +0300" stop="20270101133000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Kur'an ve Sünnet Işığında</title>
+  </programme>
+  <programme start="20270101133000 +0300" stop="20270101134000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Tarih Yazan Maddeler</title>
+  </programme>
+  <programme start="20270101134000 +0300" stop="20270101140000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzik Treni</title>
+  </programme>
+  <programme start="20270101140000 +0300" stop="20270101140500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101140500 +0300" stop="20270101142500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzik Tutkusu</title>
+  </programme>
+  <programme start="20270101142500 +0300" stop="20270101150000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Spor Panorama</title>
+  </programme>
+  <programme start="20270101150000 +0300" stop="20270101150500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101150500 +0300" stop="20270101154000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Enerji Masası</title>
+  </programme>
+  <programme start="20270101154000 +0300" stop="20270101160000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzik Yağmuru</title>
+  </programme>
+  <programme start="20270101160000 +0300" stop="20270101160500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101160500 +0300" stop="20270101163500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Kanun Ne Diyor</title>
+  </programme>
+  <programme start="20270101163500 +0300" stop="20270101165000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Evvel Zaman Gezgini</title>
+  </programme>
+  <programme start="20270101165000 +0300" stop="20270101165500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Tanıtım / Kısa Belgesel</title>
+  </programme>
+  <programme start="20270101165500 +0300" stop="20270101170000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  </programme>
+  <programme start="20270101170000 +0300" stop="20270101170500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101170500 +0300" stop="20270101172000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Nereden Geldi</title>
+  </programme>
+  <programme start="20270101172000 +0300" stop="20270101173500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Satır Arası Tarih</title>
+  </programme>
+  <programme start="20270101173500 +0300" stop="20270101180000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Notaların Dansı</title>
+  </programme>
+  <programme start="20270101180000 +0300" stop="20270101185500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Günün Özeti</title>
+  </programme>
+  <programme start="20270101185500 +0300" stop="20270101190000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Gümüş Perdede 5 dakika</title>
+  </programme>
+  <programme start="20270101190000 +0300" stop="20270101192500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101192500 +0300" stop="20270101193500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Düşünce Durakları</title>
+  </programme>
+  <programme start="20270101193500 +0300" stop="20270101195000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Müzikle 15 Dakika</title>
+  </programme>
+  <programme start="20270101195000 +0300" stop="20270101195500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Kas Hafızası</title>
+  </programme>
+  <programme start="20270101195500 +0300" stop="20270101200000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Geçiş Müziği (Kısa Dalga Frekans Değişikliği)</title>
+  </programme>
+  <programme start="20270101200000 +0300" stop="20270101205500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Anılarda Kalanlar</title>
+  </programme>
+  <programme start="20270101205500 +0300" stop="20270101210000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Tanıtım / Kısa Belgesel</title>
+  </programme>
+  <programme start="20270101210000 +0300" stop="20270101210500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101210500 +0300" stop="20270101220000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Bizim Eller</title>
+  </programme>
+  <programme start="20270101220000 +0300" stop="20270101230000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Akşamın Adresi</title>
+  </programme>
+  <programme start="20270101230000 +0300" stop="20270101231500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Haberler</title>
+  </programme>
+  <programme start="20270101231500 +0300" stop="20270101233500 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
+    <title lang="tr">Arkası Yarın</title>
+  </programme>
+  <programme start="20270101233500 +0300" stop="20270102000000 +0300" channel="trt.radyo.turkiyenin-sesi-radyosu">
     <title lang="tr">Türk Pop Müziği</title>
   </programme>
 </tv>
